@@ -28,7 +28,7 @@ src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXMyb3F1NHFsZHI5OWVrbm5sd
 
 
 - I’m currently learning **DSA / Python / Data Science**
-- I’m looking to collaborate on **Python / Data Science**
+- I’m looking to collaborate on **Python / AI/ML**
 
 <h3 align="left">Languages and Tools:</h3>
 
