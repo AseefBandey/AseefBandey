@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Aseef Bandey</h1>
-<h3 align="center">A CSE & A Software Engineering Student from Kashmir!</h3>
+<h3 align="center">A CSE & A Software Engineering Student </h3>
 
 <!--
 <img align="right" alt="coding" width="400"
